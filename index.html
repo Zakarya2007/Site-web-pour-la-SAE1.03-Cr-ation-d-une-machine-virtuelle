@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Rapport SAE - Gr107</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    	<style>
+ 		body {padding-top: 80px;}
+	</style>
+  </head>
+  <body>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-primary fixed-top">
+    	<div class="container">
+    		<span class="navbar-brand">Rapport SAE - Gr107</span>
+    		<ul class="navbar-nav">
+    			<li class="nav-item"><a class="nav-link" href="#">Accueil</a></li>
+    			<li class="nav-item"><a class="nav-link active" href="#">Théorie</a></li>
+    			<li class="nav-item"><a class="nav-link" href="#">Installation</a></li>
+    			<li class="nav-item"><a class="nav-link" href="#">Configuration</a></li>
+    			</ul>
+    		  </div>  
+    	 </nav>
+    	<div class="container">
+    	
+    		<div class="text-center">
+    			<h1>Installation poste de développement</h1>
+    			<p>Rapport des semaines 1 à 5 - Groupe 107</p>
+    		</div>
+    		<hr>
+    		<br>
+    		<div style="border: 1px solid black;
+    			    padding: 20px;
+    			    margin-bottom: 20px;">
+    		     <h3>Partie Théorique</h3>
+    		     <p>Réponses aux questions du sujet (S1-B7).</p>
+    		     <hr>
+    		     
+    		     <h4>1. Définition de la virtualisation</h4>
+    		     <p>La virtualisation permet de faire tourner plusieurs ordinateurs virtuels en même temps sur une seule machine non-virtuelle. Cela permet d'économiser du matériel et de l'énergie.</p>
+    		     
+    		     <br>
+    		     
+    		     <h4>2. Différences techniques</h4>
+    		     <ul>
+    		     	<li><b>Emulateur :</b> Imite le matériel. C'est souvent lent.</li>
+    		     	<li><b>Simulateur :</b> Imite le comportement pour l'entrainement mais pas forcément le matériel.</li>
+    			<li><b>Virtualisation :</b> Utilise les vrais ressources du PC (CPU, RAM). C'est très rapide.</li>
+    		     </ul>
+    		     
+    		     <br>
+    		     
+    		     <h4>3. Type de virtualisation</h4>
+    		     <p>Avec <b>VirtualBox</b>, nous utilisons la virtualisation de <b>Type 2</b> (Hosted). Le logiciel s'installe sur notre système (Windows ou Linux) comme une application normale.</p>
+    		     
+    		     <br>
+    		     
+    		     <h4>4. Sauvegarde</h4>
+    		     <p>La machine virtuelle est enregistrée sous forme de fichiers (le disque dur est un fichier <code>.vdi</code>) situés sur le disque dur de notre ordinateur physique.</p>
+    		 </div>
+    	<div class="card">
+    		<div class="card-body">
+    			<h3>1. Création de la machine virtuelle</h3>
+    			<p>Logiciel utilisé : <b>VirtualBox</b>.</p>
+    			<ul>
+    				<li><b>Système :</b> Debian 12 (Bookworm).</li>
+    				<li><b>RAM :</b> 4 Go.</li>
+    				<li><b>Disque :</b> 20 Go (Dynamique).</li>
+    			</ul>
+    			<p><b>Partitionnement :</b> Une seule partition (Recommandé).</p>
+    			
+    			<div style="text-align: center; margin-top: 15px;">
+    				<img src="images/logo.png" class="img-fluid border"
+    								  style="border: 1px solid black;
+    								  padding: 5px;"
+    								  alt="Logo">
+    								 
+   			&nbsp; &nbsp; <img src="images/version.png" style="width: 45%;
+   								       border: 1px solid black;
+   								       padding: 5px;"
+   								       alt="Version">
+			<br>
+			<p><i>Captures d'écran : Vue générale et version précise</i></p>
+			</div>					      	       
+    		 </div>
+    	<br>
+    
+    <div class="card">
+    	<div class="card-body">
+    	<h3>2. Configuration</h3>
+    	
+    	<h4>Les Utilisateurs</h4>
+    	<ul>
+    		<li><b>root</b> : Administrateur.</li>
+    		<li><b>admin_gr107...</b> : Compte principal.</li>
+    		<li><b>binome01</b> : Compte test.</li>
+    	</ul>
+    	
+    	<hr>
+    	
+    	<h4>Le Prompt</h4>
+    	<p>On a modifié le fichier <code>.bashrc </code>pour mettre le nom du groupe en couleur.</p>
+    	
+    	<div style="text-align: center;
+    		    margin-top: 10px;">
+    	     <img src="images/Preuve_terminal.png" class="img-fluid border" alt="Preuve terminal">
+    	</div>
+       </div>
+      </div>
+      
+      <table style="width:100%;
+      		  border: 1px solid black;
+      		  border-collapse: collapse;">
+      		  
+      <tr>
+      <tr style="background-color: #eee;">
+      <th style="border: 1px solid black; padding: 10px;">Semaines</th>
+      <th style="border: 1px solid black; padding: 10px;">Travaux réalisés</th>
+      </tr>
+      <tr>
+      <tr style="background-color: #eee;">
+      	<td style="border: 1px solid black; padding: 10px;">S1-B2 à S1_B3</td>
+      	<td style="border: 1px solid black; padding: 10px;">Création de la MV; comptes utilisateurs et prompt</td>
+      </tr>
+      <tr>
+      	<td style="border: 1px solid black; padding: 10px;">S1-B4</td>
+      	<td style="border: 1px solid black; padding: 10px;">Installation et configuration du service web Apache</td>
+      </tr>
+      <tr>
+      	<td style="border: 1px solid black; padding: 10px;">S1-B5 à B6</td>
+      	<td style="border: 1px solid black; padding: 10px;">Réalisation des pages HTML/CSS du dossier</td>
+      </tr>
+      <tr>
+      	<td style="border: 1px solid black; padding: 10px;">S1-B7</td>
+      	<td style="border: 1px solid black; padding: 10px;">Évaluation finale en séance de TP</td>
+      </tr>
+      </table>
+      <h4>Justification de l'architecture et l'organisation des fichiers</h4>
+      <p>On a mis le rapport dans index.html et nos images dans un dossier /img afin de séparer le contenu du code et permettre au serveur Apache de trouver la page d'accueil immédiatement.</p>
+      <div style="border: 1px solid black; padding: 20px; margin-top: 20px;">
+      <h3>4. Notice d'utilisation</h3>
+      <p>Ce guide permet de prendre en main la station de travail virtualisée</p>
+      <h4>1. Connexion au système</h4>
+      <ul>
+      	<li><code>root</code></li>
+      	<li><code>admin_gr107_binome01</code></li>
+      	<li><code>binome01</code></li>
+      </ul>
+      <h4>2. Accès au rapport Web</h4>
+      <ul>
+      	<li>Il faut ouvrir Firefox link:http://localhost</li>
+      	</ul>
+      <h4>3. Arrêt de la machine</h4>
+      <ul>
+      		<li>Il faut utiliser le bouton Éteindre en haut à droite ou sinon taper poweroff dans le terminal après avoir écrit su - pour avoir les droits</li>
+      </ul>
+      </div>
+      <div style="border: 1px solid black; padding: 20px; margin-top: 20px;">
+      <h3>5. English Commentary (R1.10)</h3>
+      <p>To see our work, please refer to the video file "Video_Anglais_S1.03_Zakarya&Alan107.mp4" on Moodle.</p> 
+      <br><br>
+     
+      <section id="technique">
+      	<h2>Documentation technique : Installation du serveur</h2>
+      	<div class="doc-step">
+      		<h3>1. Configuration de la Machine Virtuelle</h3>
+      		<p>Pour accueillir notre serveur Debian 12, nous avons configuré une machine virtuelle nommée <strong>SAE103_Gr107_BO1</strong> avec les ressources suivantes : 4096 Mo de mémoire vive (RAM) et 2 processeurs.</p>
+      		<div class="img-container">
+      			<img src="images/config_hardware.png" alt="Réglages VirtualBox">
+      			<img src="images/recap_vm.png" alt="Récapitulatif de la VM">
+      		</div>
+      	</div>
+      	
+      	<div class="doc-step">
+      		<h3>2. Installation de Debian 12</h3>
+      		<p>Le nom d'hôte choisi pour le système est <strong>sae103-gr107-b01</strong>. Nous avons opté pour un partitionnement assisté utilisant tout le disque avec une partition racine en ext4 de 20.4Go et 1 Go de SWAP.</p>
+      		<div class="img-container">
+      			<img src="images/hostname.png" alt="Nom de la machine">
+      			<img src="images/partitionnement.png" alt="Table des partitions">
+      		</div>
+      		<p>Lors de la séléction des logiciels, nous avons installé l'environnement GNOME, le serveur SSH et les utilitaires usuels.</p>
+      		<img src="images/logiciels.png" alt="Choix des logiciels">
+      	</div>
+	<div class==doc-step">
+	<h3>3. Gestion des comptes utilisateurs</h3>
+	<p>Nous avons créé les utilisateurs binome01_1 et binome01_2. La commande tail -n 3 /etc/passwd permet de confirmer leur présence.</p>
+	<img src="images/comptes.png" alt="Comptes utilisateurs">
+	</div>
+	<div class="doc-step">
+		<h3>4. Déploiement du serveur Apache</h3>
+		<p>Enfin, nous avons vérifié le bon fonctionnement du serveur web. La page par défaut d'Apachee22 s'affiche correctement sur le navigateur Firefox de la VM.</p>
+		<img src="images/preuve_apache.png" alt="Serveur Apache fonctionnel">
+	</div>
+</section>
+	<section id="justification">
+		<h2>Justification technique</h2>
+		<p>Ce site utilise une structure HTML5 sémantique. Pour le style, nous avons utilisé Bootstrap 5 pour avoir un design moderne et responsive.</p>
+	</section>
+      <footer class="bg-light text-center" style="padding: 20px;
+      						  border-top: 1px solid gray;">
+      	&copy; 2025 - IUT Paris Rives de Seine
+      </footer>
+</body>
+</html>
+    			
+    			
